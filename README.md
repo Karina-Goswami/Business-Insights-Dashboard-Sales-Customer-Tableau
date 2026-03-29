@@ -1,4 +1,5 @@
 
+
 Project Overview
 
 In today’s fast-paced business environment, understanding customer behavior and sales performance is essential for making data-driven decisions.
@@ -91,6 +92,6 @@ Skills Demonstrated
 
 Connect With Me
 
-* LinkedIn: *(Add your link)*
-* GitHub: *(Your profile link)*
+* LinkedIn: www.linkedin.com/in/karina-goswami-0323bb321
+* GitHub:  https://github.com/Karina-Goswami
 

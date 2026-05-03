@@ -1,12 +1,10 @@
-
-
-Project Overview
+**Project Overview**
 
 In today’s fast-paced business environment, understanding customer behavior and sales performance is essential for making data-driven decisions.
 
 This project demonstrates how **interactive dashboards in Power BI** can transform complex business data into clear, actionable insights for better decision-making.
 
-Business Problem
+**Business Problem**
 
 Organizations often face challenges in understanding:
 
@@ -15,11 +13,11 @@ Organizations often face challenges in understanding:
 * Performance of **products and sub-categories**
 * **Year-over-Year (YoY)** growth in sales, profit, and quantity
 
-Solution Approach
+**Solution Approach**
 
 To solve these challenges, two interactive dashboards were developed:
 
-Customer Dashboard
+**Customer Dashboard**
 
 Provides deep insights into customer behavior:
 
@@ -27,10 +25,10 @@ Provides deep insights into customer behavior:
 * Analyzes customer distribution across **product sub-categories**
 * Visualizes **segment-wise sales performance**
 
-Outcome:
+**Outcome:**
 Helps businesses focus on high-value customers and improve retention strategies.
 
-Sales Dashboard
+**Sales Dashboard**
 
 Focuses on overall business performance:
 
@@ -39,12 +37,10 @@ Focuses on overall business performance:
 * Compares **sub-category sales vs profit**
 * Visualizes **sales trends over time**
 
-Outcome:
+**Outcome:**
 Supports inventory optimization, sales planning, and identification of profitable products.
 
-
-
-Key Features
+**Key Features**
 
 * Interactive filters and slicers
 * KPI cards for quick performance tracking
@@ -52,33 +48,25 @@ Key Features
 * Customer segmentation insights
 * Product performance evaluation
 
-Tools & Technologies Used
+**Tools & Technologies Used**
 
-* **Power BI** – Dashboard development
-* **DAX** – Calculated measures and KPIs
-* **Power Query** – Data cleaning and transformation
+* **Tableau** – Dashboard development
 * **Excel / CSV** – Data source
 
-Project Structure
-📁 Business-Insights-Dashboard
-│── 📊 Dashboard.pbix
-│── 📁 Dataset
-│── 📄 README.md
-│── 📷 Screenshots
-
-Dashboard Preview
+**Dashboard Preview**
 
 <img width="1285" height="828" alt="image" src="https://github.com/user-attachments/assets/d4d42347-28c0-4173-bd44-9b0f2b41069d" />
+<img width="1201" height="775" alt="Screenshot 2025-12-20 214533" src="https://github.com/user-attachments/assets/3b05ad44-a064-4fb3-8c44-1c88e5d2035b" />
 
 
-Business Impact
+**Business Impact**
 
 * Prioritize **high-value customers and products**
 * Allocate resources effectively across regions and segments
 * Enable **data-driven strategic decisions**
 * Monitor business performance in real-time
 
-Key Takeaway
+**Key Takeaway**
 
 Dashboards are not just visualizations—they are powerful decision-making tools that transform raw data into actionable insights, helping businesses grow efficiently.
 
